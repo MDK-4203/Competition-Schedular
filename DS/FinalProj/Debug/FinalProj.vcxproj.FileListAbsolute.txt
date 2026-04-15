@@ -1,0 +1,7 @@
+D:\FinalProj\FinalProj\Debug\FinalProj.vcxproj.AssemblyReference.cache
+D:\FinalProj\FinalProj\Debug\FinalProj.CreditsForm.resources
+D:\FinalProj\FinalProj\Debug\FinalProj.MatchSimulator.resources
+D:\FinalProj\FinalProj\Debug\FinalProj.ViewSchedule.resources
+D:\FinalProj\FinalProj\Debug\FinalProj.ViewTeams.resources
+D:\FinalProj\FinalProj\Debug\FinalProj.WelcomeForm.resources
+D:\FinalProj\FinalProj\Debug\FinalProj.vcxproj.GenerateResource.cache

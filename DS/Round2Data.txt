@@ -1,0 +1,8 @@
+ Cybrary,  Hackaday, 31/12/24 11:00, Completed,  Cybrary
+ RedTeamer,  BlueTeamer, 31/12/24 11:00, Completed,  RedTeamer
+ Cryptovenger,  OverTheWire, 31/12/24 11:00, Completed,  OverTheWire
+ SaintHacker,  NullByte, 31/12/24 11:00, Completed,  NullByte
+ Cybrary,  Hackaday, 31/12/24 11:00, Completed,  Cybrary
+ RedTeamer,  BlueTeamer, 31/12/24 11:00, Completed,  RedTeamer
+ Cryptovenger,  OverTheWire, 31/12/24 11:00, Completed,  OverTheWire
+ SaintHacker,  NullByte, 31/12/24 11:00, Completed,  NullByte

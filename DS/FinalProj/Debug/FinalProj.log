@@ -1,0 +1,4 @@
+﻿  WelcomeForm.cpp
+D:\FinalProj\WelcomeForm.cpp(10,6): warning C4829: Possibly incorrect parameters to function main. Consider 'int main(Platform::Array<Platform::String^>^ argv)'
+  Match.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  FinalProj.vcxproj -> D:\FinalProj\Debug\FinalProj.exe
